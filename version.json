@@ -1,10 +1,10 @@
 {
- "versionCode": 478,
- "versionName": "4.0.0-alpha478",
- "publishedAt": "2026-12-28T15:52:50+02:00",
- "md5": "21f1f07a6be11f17ed92344861ffe440",
- "sha256": "d01a6e78cc11a84850a0878d80be2adc7ff4202a0872125d535b3c9a96d59f6c",
- "size": 4316906,
+ "versionCode": 479,
+ "versionName": "4.0.0-alpha479",
+ "publishedAt": "2026-12-28T15:55:55+02:00",
+ "md5": "ff536b5cfca8b9110f8516424c15b64a",
+ "sha256": "226d6e2a434e9414115881a52211b49e52bf3e0efa15e603e8041e96f6802c3d",
+ "size": 4321002,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "القنوات بقت تفتح من الكاش، والصف اللي مش راضي يحمّل بيقول\n\nChannels open from the cache, and a row that fails says so"
+ "notes": "الدخول بكود QR من الموبايل — من غير كتابة على الريموت\n\nLog in with a QR code from the phone, no typing on the remote"
 }
