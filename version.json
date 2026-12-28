@@ -1,10 +1,10 @@
 {
- "versionCode": 479,
- "versionName": "4.0.0-alpha479",
- "publishedAt": "2026-12-28T15:55:55+02:00",
- "md5": "ff536b5cfca8b9110f8516424c15b64a",
- "sha256": "226d6e2a434e9414115881a52211b49e52bf3e0efa15e603e8041e96f6802c3d",
+ "versionCode": 480,
+ "versionName": "4.0.0-alpha480",
+ "publishedAt": "2026-12-28T16:01:05+02:00",
+ "md5": "77a23ec9210bc1c2a11bca1c44aa8ae1",
+ "sha256": "6ee2e8114053232947ddf8498aba015e2bfa1125dd1099de03e74330a12f786c",
  "size": 4321002,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "الدخول بكود QR من الموبايل — من غير كتابة على الريموت\n\nLog in with a QR code from the phone, no typing on the remote"
+ "notes": "رابط الكود تحت الـQR، وزر الدخول بقى واضح لما الحقول مليانة\n\nThe code page address under the QR, and a login button that looks usable when the fields are filled"
 }
