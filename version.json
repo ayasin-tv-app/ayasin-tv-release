@@ -1,10 +1,10 @@
 {
- "versionCode": 476,
- "versionName": "4.0.0-alpha476",
- "publishedAt": "2026-12-28T15:45:40+02:00",
- "md5": "f8d00779b0ff055818748d2b61088f31",
- "sha256": "fd922ea07426877e0faa7d5dd85b75279a090b54eb779a218977891a9a25dcb1",
+ "versionCode": 477,
+ "versionName": "4.0.0-alpha477",
+ "publishedAt": "2026-12-28T15:50:00+02:00",
+ "md5": "f5107922e0fb444aa4a7fc19d30e64db",
+ "sha256": "134de363751249166801859c0eaf7c2554b21936e8049c9590f3ee599ab3daf9",
  "size": 4312810,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "أزرار الشريط السفلي بقت تفتح شاشاتها — كانت ميتة\n\nThe bottom bar buttons open their screens now"
+ "notes": "الرئيسية بقت تظهر بسرعة بدل ما تستنى البلايليست كلها\n\nThe home screen appears quickly instead of waiting for the whole playlist"
 }
