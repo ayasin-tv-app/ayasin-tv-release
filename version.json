@@ -1,10 +1,10 @@
 {
- "versionCode": 481,
- "versionName": "4.0.0-alpha481",
- "publishedAt": "2026-12-28T20:55:45+02:00",
- "md5": "1a68023f4d168afee315bb12a8f58e60",
- "sha256": "a4c5704a12e51e072e910b761161c45f93963616aa82bcc36d893554fe07485d",
+ "versionCode": 484,
+ "versionName": "4.0.0-alpha484",
+ "publishedAt": "2026-12-28T21:38:20+02:00",
+ "md5": "034f0c36643be63669bf1c0a6a33dca6",
+ "sha256": "e1940e22f5e3ef63253cc2f0f9d68e665a248156b3d1b9bbecfe1f65f9e4fe12",
  "size": 4321002,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "الدخول بالـQR بقى مشفّر من الموبايل للتلفزيون — البيانات مش بتوصل للسيرفر مقروءة\n\nQR login is end to end encrypted; the details never reach the server readable"
+ "notes": "لوجو القناة بقى يبان كامل بدل ما يتقص ويكبر\n\nChannel logos show whole instead of being cropped and enlarged"
 }
