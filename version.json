@@ -1,10 +1,10 @@
 {
- "versionCode": 480,
- "versionName": "4.0.0-alpha480",
- "publishedAt": "2026-12-28T16:01:05+02:00",
- "md5": "77a23ec9210bc1c2a11bca1c44aa8ae1",
- "sha256": "6ee2e8114053232947ddf8498aba015e2bfa1125dd1099de03e74330a12f786c",
+ "versionCode": 481,
+ "versionName": "4.0.0-alpha481",
+ "publishedAt": "2026-12-28T20:55:45+02:00",
+ "md5": "1a68023f4d168afee315bb12a8f58e60",
+ "sha256": "a4c5704a12e51e072e910b761161c45f93963616aa82bcc36d893554fe07485d",
  "size": 4321002,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "رابط الكود تحت الـQR، وزر الدخول بقى واضح لما الحقول مليانة\n\nThe code page address under the QR, and a login button that looks usable when the fields are filled"
+ "notes": "الدخول بالـQR بقى مشفّر من الموبايل للتلفزيون — البيانات مش بتوصل للسيرفر مقروءة\n\nQR login is end to end encrypted; the details never reach the server readable"
 }
