@@ -1,10 +1,10 @@
 {
- "versionCode": 474,
- "versionName": "4.0.0-alpha474",
- "publishedAt": "2026-12-28T15:07:26+02:00",
- "md5": "d8392d92dfb5fa72d81cdf53dd65773c",
- "sha256": "a54aabfbf4449c8ff4a90e24c2041e898c7a8dcc2f632088a322444dd12e40bf",
+ "versionCode": 476,
+ "versionName": "4.0.0-alpha476",
+ "publishedAt": "2026-12-28T15:45:40+02:00",
+ "md5": "f8d00779b0ff055818748d2b61088f31",
+ "sha256": "fd922ea07426877e0faa7d5dd85b75279a090b54eb779a218977891a9a25dcb1",
  "size": 4312810,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "التطبيق بيسجّل آخر خطوة قبل أي عطل وبيبعت التقرير لوحده\n\nThe app records the last step before a crash and sends the report itself"
+ "notes": "أزرار الشريط السفلي بقت تفتح شاشاتها — كانت ميتة\n\nThe bottom bar buttons open their screens now"
 }
