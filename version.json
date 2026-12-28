@@ -1,10 +1,10 @@
 {
- "versionCode": 477,
- "versionName": "4.0.0-alpha477",
- "publishedAt": "2026-12-28T15:50:00+02:00",
- "md5": "f5107922e0fb444aa4a7fc19d30e64db",
- "sha256": "134de363751249166801859c0eaf7c2554b21936e8049c9590f3ee599ab3daf9",
- "size": 4312810,
+ "versionCode": 478,
+ "versionName": "4.0.0-alpha478",
+ "publishedAt": "2026-12-28T15:52:50+02:00",
+ "md5": "21f1f07a6be11f17ed92344861ffe440",
+ "sha256": "d01a6e78cc11a84850a0878d80be2adc7ff4202a0872125d535b3c9a96d59f6c",
+ "size": 4316906,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "الرئيسية بقت تظهر بسرعة بدل ما تستنى البلايليست كلها\n\nThe home screen appears quickly instead of waiting for the whole playlist"
+ "notes": "القنوات بقت تفتح من الكاش، والصف اللي مش راضي يحمّل بيقول\n\nChannels open from the cache, and a row that fails says so"
 }
