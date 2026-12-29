@@ -1,10 +1,10 @@
 {
- "versionCode": 491,
- "versionName": "4.0.0-alpha491",
- "publishedAt": "2026-12-29T10:58:15+02:00",
- "md5": "2fbcc6e503f069757f154f701b6c87ed",
- "sha256": "38a7278056ef4701112b343484d1dd5dc3a7c2ca8ab93640b522f896e824e320",
- "size": 4329347,
+ "versionCode": 492,
+ "versionName": "4.0.0-alpha492",
+ "publishedAt": "2026-12-29T14:16:45+02:00",
+ "md5": "6fddffb13c616bfe5e722115e301cb06",
+ "sha256": "a22a5b60e5acb5e18fae028a5cb9a684881e343adec6fa3c5be9f13fada7ca08",
+ "size": 4337539,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "جديد: زر الأرشيف — بيتفرج على اللي فات من القنوات اللي بتدعمه\n\nNew: the Archive button — watch what already aired on the channels that support it"
+ "notes": "جديد: كاست على التليفزيون — التطبيق بيلاقي الأجهزة على الشبكة ويبعتلها القناة أو الفيلم\n\nNew: cast to the TV — the app finds devices on the network and sends them the channel or the film"
 }
