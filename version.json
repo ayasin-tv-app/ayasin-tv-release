@@ -1,10 +1,10 @@
 {
- "versionCode": 486,
- "versionName": "4.0.0-alpha486",
- "publishedAt": "2026-12-29T09:56:20+02:00",
- "md5": "a4a681e2791d56d1c47041d7f1528af0",
- "sha256": "5cc081150c50101893aec9c72b60bb497922b6cc507b5e6641cfc78db337f185",
- "size": 4321002,
+ "versionCode": 487,
+ "versionName": "4.0.0-alpha487",
+ "publishedAt": "2026-12-29T10:31:40+02:00",
+ "md5": "d255a864c8c9e27ecea5cea1498616c1",
+ "sha256": "03bb2d837353110d30cc2389a6263aae7d8b76f5fa8a7eab8252ab0e7cb68092",
+ "size": 4325173,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "إصلاح الكراش: الضغط على فيلم أو فتح شاشة القرآن أو العبادات كان بيقفل التطبيق\n\nCrash fix: tapping a film, or opening the Quran or Worship screen, closed the app"
+ "notes": "الهيرو بقى عربي من اليمين والغمقان معاه · اللافتة بقت أبيض واضحة · الغمقان بيغطي النص على التلفزيون · كارت أفقي للقناة بلوجو كبير · الشريط العلوي واحد في كل الشاشات\n\nHero reads right-to-left in Arabic with its scrim · the banner is crisp white · the scrim covers the text on TV · a horizontal channel card with a large logo · one top bar across every screen"
 }
