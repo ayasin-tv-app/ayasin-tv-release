@@ -1,10 +1,10 @@
 {
- "versionCode": 484,
- "versionName": "4.0.0-alpha484",
- "publishedAt": "2026-12-28T21:38:20+02:00",
- "md5": "034f0c36643be63669bf1c0a6a33dca6",
- "sha256": "e1940e22f5e3ef63253cc2f0f9d68e665a248156b3d1b9bbecfe1f65f9e4fe12",
+ "versionCode": 485,
+ "versionName": "4.0.0-alpha485",
+ "publishedAt": "2026-12-29T09:49:50+02:00",
+ "md5": "b052ff4667f9d398006923e4a3695bee",
+ "sha256": "1a6710eecb109c49f1db009c8805b812f68907e9f607912d6f5628d8838a6472",
  "size": 4321002,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "لوجو القناة بقى يبان كامل بدل ما يتقص ويكبر\n\nChannel logos show whole instead of being cropped and enlarged"
+ "notes": "هيرو الهوم: لوجو القناة المباشرة بيبان كامل والبوستر مليان للفيلم · تقرير الكراش بياخد فرصته قبل ما العملية تموت\n\nHome hero: the live channel logo shows whole and the poster stays full for a film · the crash report gets its chance before the process dies"
 }
