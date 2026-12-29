@@ -1,10 +1,10 @@
 {
- "versionCode": 489,
- "versionName": "4.0.0-alpha489",
- "publishedAt": "2026-12-29T10:45:00+02:00",
- "md5": "99ff04b1356ad7c78ceba74ddb1e21ed",
- "sha256": "e36e6aafadf02d525763836ee56a9ae3770d601c5bc05198ee173d3db8fc789b",
+ "versionCode": 490,
+ "versionName": "4.0.0-alpha490",
+ "publishedAt": "2026-12-29T10:49:10+02:00",
+ "md5": "d0ea84484a21452240ac2ea7314f22f8",
+ "sha256": "7f1334ad11b5c93ad64ed7e8fbf03bdedfd4d4bb33e0a178a5c5f0bb0984110a",
  "size": 4325251,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "نص المعلومات تحت عنوان الهيرو بقى أوضح على أي بوستر\n\nThe metadata text under the hero title is clearer on any poster"
+ "notes": "أسماء أزرار المشغل بقت أوضح، والشريط زي ما هو ١٠٠\n\nThe player button labels are clearer, and the bar stays at 100"
 }
