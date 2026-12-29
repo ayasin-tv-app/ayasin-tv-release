@@ -1,10 +1,10 @@
 {
- "versionCode": 485,
- "versionName": "4.0.0-alpha485",
- "publishedAt": "2026-12-29T09:49:50+02:00",
- "md5": "b052ff4667f9d398006923e4a3695bee",
- "sha256": "1a6710eecb109c49f1db009c8805b812f68907e9f607912d6f5628d8838a6472",
+ "versionCode": 486,
+ "versionName": "4.0.0-alpha486",
+ "publishedAt": "2026-12-29T09:56:20+02:00",
+ "md5": "a4a681e2791d56d1c47041d7f1528af0",
+ "sha256": "5cc081150c50101893aec9c72b60bb497922b6cc507b5e6641cfc78db337f185",
  "size": 4321002,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "هيرو الهوم: لوجو القناة المباشرة بيبان كامل والبوستر مليان للفيلم · تقرير الكراش بياخد فرصته قبل ما العملية تموت\n\nHome hero: the live channel logo shows whole and the poster stays full for a film · the crash report gets its chance before the process dies"
+ "notes": "إصلاح الكراش: الضغط على فيلم أو فتح شاشة القرآن أو العبادات كان بيقفل التطبيق\n\nCrash fix: tapping a film, or opening the Quran or Worship screen, closed the app"
 }
