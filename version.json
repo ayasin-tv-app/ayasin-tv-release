@@ -1,10 +1,10 @@
 {
- "versionCode": 487,
- "versionName": "4.0.0-alpha487",
- "publishedAt": "2026-12-29T10:31:40+02:00",
- "md5": "d255a864c8c9e27ecea5cea1498616c1",
- "sha256": "03bb2d837353110d30cc2389a6263aae7d8b76f5fa8a7eab8252ab0e7cb68092",
- "size": 4325173,
+ "versionCode": 488,
+ "versionName": "4.0.0-alpha488",
+ "publishedAt": "2026-12-29T10:39:35+02:00",
+ "md5": "e7c9f190d749dd884a9cb0930e543e60",
+ "sha256": "ceffe4a5d84d0b3c8ecd6443a442872a85c983696156ac151f97f3bfdcbb5a78",
+ "size": 4325251,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "الهيرو بقى عربي من اليمين والغمقان معاه · اللافتة بقت أبيض واضحة · الغمقان بيغطي النص على التلفزيون · كارت أفقي للقناة بلوجو كبير · الشريط العلوي واحد في كل الشاشات\n\nHero reads right-to-left in Arabic with its scrim · the banner is crisp white · the scrim covers the text on TV · a horizontal channel card with a large logo · one top bar across every screen"
+ "notes": "الهيرو على الموبايل بقى مقروء على أي بوستر · لافتة \"كمّل مشاهدة\" بقى ليها خلفية · كروت القنوات بتتحاذى من فوق\n\nThe hero reads on any poster on the phone · the continue-watching label has a background · channel cards align from the top"
 }
