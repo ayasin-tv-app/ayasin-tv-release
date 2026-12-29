@@ -1,10 +1,10 @@
 {
- "versionCode": 490,
- "versionName": "4.0.0-alpha490",
- "publishedAt": "2026-12-29T10:49:10+02:00",
- "md5": "d0ea84484a21452240ac2ea7314f22f8",
- "sha256": "7f1334ad11b5c93ad64ed7e8fbf03bdedfd4d4bb33e0a178a5c5f0bb0984110a",
- "size": 4325251,
+ "versionCode": 491,
+ "versionName": "4.0.0-alpha491",
+ "publishedAt": "2026-12-29T10:58:15+02:00",
+ "md5": "2fbcc6e503f069757f154f701b6c87ed",
+ "sha256": "38a7278056ef4701112b343484d1dd5dc3a7c2ca8ab93640b522f896e824e320",
+ "size": 4329347,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "أسماء أزرار المشغل بقت أوضح، والشريط زي ما هو ١٠٠\n\nThe player button labels are clearer, and the bar stays at 100"
+ "notes": "جديد: زر الأرشيف — بيتفرج على اللي فات من القنوات اللي بتدعمه\n\nNew: the Archive button — watch what already aired on the channels that support it"
 }
