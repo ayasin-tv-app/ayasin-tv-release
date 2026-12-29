@@ -1,10 +1,10 @@
 {
- "versionCode": 493,
- "versionName": "4.0.0-alpha493",
- "publishedAt": "2026-12-29T14:49:20+02:00",
- "md5": "50ada03ec7b2967381b600765f9a86a1",
- "sha256": "37623beea1b8e41703d01c7b5afd44c3a261f8a16572c2c6fe7ab2e8750cf90a",
- "size": 4337539,
+ "versionCode": 494,
+ "versionName": "4.0.0-alpha494",
+ "publishedAt": "2026-12-29T14:56:15+02:00",
+ "md5": "1c8e1789a59be7399e40105c84d98dee",
+ "sha256": "1b0b5747bc3952030818c8d2c39c0daa407a5855409d484f3e7065b59117a16d",
+ "size": 4341782,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "تنبيه في شيت الكاست: الرابط بيتبعت للتليفزيون وفيه بيانات اشتراكك\n\nA note in the cast sheet: the link sent to the TV carries your subscription details"
+ "notes": "جديد: مشاهدة قناتين مع بعض — الصوت من اللي تختاره\n\nNew: watch two channels at once — sound from whichever you choose"
 }
