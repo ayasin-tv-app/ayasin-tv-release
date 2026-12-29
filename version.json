@@ -1,10 +1,10 @@
 {
- "versionCode": 488,
- "versionName": "4.0.0-alpha488",
- "publishedAt": "2026-12-29T10:39:35+02:00",
- "md5": "e7c9f190d749dd884a9cb0930e543e60",
- "sha256": "ceffe4a5d84d0b3c8ecd6443a442872a85c983696156ac151f97f3bfdcbb5a78",
+ "versionCode": 489,
+ "versionName": "4.0.0-alpha489",
+ "publishedAt": "2026-12-29T10:45:00+02:00",
+ "md5": "99ff04b1356ad7c78ceba74ddb1e21ed",
+ "sha256": "e36e6aafadf02d525763836ee56a9ae3770d601c5bc05198ee173d3db8fc789b",
  "size": 4325251,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "الهيرو على الموبايل بقى مقروء على أي بوستر · لافتة \"كمّل مشاهدة\" بقى ليها خلفية · كروت القنوات بتتحاذى من فوق\n\nThe hero reads on any poster on the phone · the continue-watching label has a background · channel cards align from the top"
+ "notes": "نص المعلومات تحت عنوان الهيرو بقى أوضح على أي بوستر\n\nThe metadata text under the hero title is clearer on any poster"
 }
