@@ -1,10 +1,10 @@
 {
- "versionCode": 492,
- "versionName": "4.0.0-alpha492",
- "publishedAt": "2026-12-29T14:16:45+02:00",
- "md5": "6fddffb13c616bfe5e722115e301cb06",
- "sha256": "a22a5b60e5acb5e18fae028a5cb9a684881e343adec6fa3c5be9f13fada7ca08",
+ "versionCode": 493,
+ "versionName": "4.0.0-alpha493",
+ "publishedAt": "2026-12-29T14:49:20+02:00",
+ "md5": "50ada03ec7b2967381b600765f9a86a1",
+ "sha256": "37623beea1b8e41703d01c7b5afd44c3a261f8a16572c2c6fe7ab2e8750cf90a",
  "size": 4337539,
  "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv.apk",
- "notes": "جديد: كاست على التليفزيون — التطبيق بيلاقي الأجهزة على الشبكة ويبعتلها القناة أو الفيلم\n\nNew: cast to the TV — the app finds devices on the network and sends them the channel or the film"
+ "notes": "تنبيه في شيت الكاست: الرابط بيتبعت للتليفزيون وفيه بيانات اشتراكك\n\nA note in the cast sheet: the link sent to the TV carries your subscription details"
 }
