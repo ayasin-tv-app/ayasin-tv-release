@@ -1,13 +1,13 @@
 {
  "version": "3.58.860",
  "build": "20261225-4936",
- "versionCode": 496,
- "versionName": "4.0.0-alpha496",
- "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-496-native.apk",
- "md5": "4873316b36be7886db6176363b922a8c",
+ "versionCode": 497,
+ "versionName": "4.0.0-alpha497",
+ "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-497-native.apk",
+ "md5": "ea573fc0d03ff107b242049b0f167442",
  "size": 4345878,
- "sha256": "13da48c92716dd5f92ba8fe7957412d24654c829ad92a1877d18bf26cf915f83",
- "apk": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-496-native.apk",
- "dl": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-496-native.apk",
- "notes": "إصلاحات دقة: رابط الـQR ورسايل المشاهدة المتعددة\n\nAccuracy fixes: the QR link and the multiview messages"
+ "sha256": "f9adea21216fd52e9bc62f80630f041e1e64712fa7a982b7dfa45c6bb3b29cb1",
+ "apk": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-497-native.apk",
+ "dl": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-497-native.apk",
+ "notes": "إصلاح احتياطي في رابط التحديث\n\nFallback fix in the update link"
 }
