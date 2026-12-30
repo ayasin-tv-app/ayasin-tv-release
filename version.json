@@ -1,13 +1,13 @@
 {
  "version": "3.58.860",
  "build": "20261225-4936",
- "versionCode": 498,
- "versionName": "4.0.0-alpha498",
- "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-498-native.apk",
- "md5": "67f6be60121748aa2f9a3da4450db47c",
+ "versionCode": 500,
+ "versionName": "4.0.0-alpha500",
+ "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-500-native.apk",
+ "md5": "cb83fca0ee5d4192e3c4fabe72460174",
  "size": 4345878,
- "sha256": "843b176167cb9ae046c961de4400cbd9a594ce474f1b1086793968bf15f1dcbc",
- "apk": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-498-native.apk",
- "dl": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-498-native.apk",
- "notes": "إصلاح: فتح التصنيفات من القايمة الجانبية · مدة برامج الأرشيف · عدد المربعات في المشاهدة المتعددة\n\nFix: opening categories from the side menu · archive programme duration · tile count in multiview"
+ "sha256": "631e95794a67661c61b2133f3dd403c64a48e3cbee1db06cdf9ae1d4d5119d5b",
+ "apk": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-500-native.apk",
+ "dl": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-500-native.apk",
+ "notes": "سطرين نسبة جوه «عن التطبيق»: بيانات القرآن من Quran Foundation، والتلاوات من mp3quran.net وبيانات الآيات من api.quran.com. مفيش أي تغيير في الكود — classes.dex مطابق لـ٤٩٩.\n\nAttribution lines in About: Quran data from Quran Foundation, recitations from mp3quran.net, verse data from api.quran.com. No code change: classes.dex is identical to 499."
 }
