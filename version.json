@@ -1,13 +1,13 @@
 {
  "version": "3.58.860",
  "build": "20261225-4936",
- "versionCode": 500,
- "versionName": "4.0.0-alpha500",
- "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-500-native.apk",
- "md5": "cb83fca0ee5d4192e3c4fabe72460174",
+ "versionCode": 501,
+ "versionName": "4.0.0-alpha501",
+ "url": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-501-native.apk",
+ "md5": "c447f465c8f296a97e4abaf983cc9b9b",
  "size": 4345878,
- "sha256": "631e95794a67661c61b2133f3dd403c64a48e3cbee1db06cdf9ae1d4d5119d5b",
- "apk": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-500-native.apk",
- "dl": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-500-native.apk",
- "notes": "سطرين نسبة جوه «عن التطبيق»: بيانات القرآن من Quran Foundation، والتلاوات من mp3quran.net وبيانات الآيات من api.quran.com. مفيش أي تغيير في الكود — classes.dex مطابق لـ٤٩٩.\n\nAttribution lines in About: Quran data from Quran Foundation, recitations from mp3quran.net, verse data from api.quran.com. No code change: classes.dex is identical to 499."
+ "sha256": "77d8691c9fd51b1457aeee423c1eb3af3b8ab65e659b9a5fe608662fb018758e",
+ "apk": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-501-native.apk",
+ "dl": "https://ayasin-tv-pwa.ayasin-tv.workers.dev/apk/ayasin-tv-501-native.apk",
+ "notes": "إصلاحات الكاست والأرشيف: رسالة مفيش أجهزة + قفل تلقائي، وعدد مربعات المشاهدة المتعددة بيتحدّث مع حجم الشاشة\n\nCast and archive fixes: no-devices message plus auto-close, and the multiview tile count now follows screen size"
 }
